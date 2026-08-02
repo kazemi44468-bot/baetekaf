@@ -1,0 +1,495 @@
+div#container
+{
+   width: 970px;
+   position: relative;
+   margin: 0 auto 0 auto;
+   text-align: left;
+}
+body
+{
+   background-color: #FFFFFF;
+   background-image: url('images/flower-swirl10.png');
+   background-attachment: scroll;
+   background-position: left top;
+   background-repeat: repeat;
+   color: #000000;
+   font-family: "B Yekan";
+   font-weight: normal;
+   font-size: 13px;
+   line-height: 1.1875;
+   margin: 0;
+   text-align: center;
+}
+a
+{
+   color: #0000FF;
+   text-decoration: underline;
+}
+a:visited
+{
+   color: #800080;
+}
+a:active
+{
+   color: #FF0000;
+}
+a:hover
+{
+   color: #0000FF;
+   text-decoration: underline;
+}
+input:focus, textarea:focus, select:focus
+{
+   outline: none;
+}
+#PageHeader1
+{
+   background-color: transparent;
+   background-image: url('images/bac.png');
+   background-repeat: repeat;
+   background-position: left top;
+   box-sizing: border-box;
+}
+#wb_Image5
+{
+   direction: ltr;
+   vertical-align: top;
+}
+#Image5
+{
+   border: 0px solid #000000;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#Tabs1.ui-widget
+{
+   font-size: 1em !important;
+}
+#Tabs1
+{
+   padding: 4px 4px 4px 4px;
+   margin: 0;
+}
+#Tabs1 .ui-tabs-nav
+{
+   font-family: "B Yekan";
+   font-weight: normal;
+   line-height: 1.0;
+   padding: 4px 4px 0px 4px;
+   margin: 0;
+   font-size: 0;
+   text-align: justify;
+   box-sizing: border-box;
+   display: table;
+   width: 100%;
+}
+#Tabs1 .ui-tabs-nav li
+{
+   display: table-cell;
+   float: none;
+   font-family: "B Yekan";
+   font-weight: normal;
+   font-style: normal;
+   margin: 0px 2px -1px 0px;
+   text-align: center;
+}
+#Tabs1 .ui-tabs-nav li a
+{
+   display: block;
+   float: none;
+   font-size: 13px;
+   padding: 8px 10px 8px 10px;
+}
+#Tabs1, #Tabs1 .ui-corner-all, #Tabs1 .ui-corner-top
+{
+   border-top-left-radius: 6px;
+   border-top-right-radius: 6px;
+}
+#Tabs1, #Tabs1 .ui-corner-all, #Tabs1 .ui-corner-bottom
+{
+   border-bottom-right-radius: 6px;
+   border-bottom-left-radius: 6px;
+}
+#Tabs1 .ui-tabs-panel
+{
+   position: relative;
+   left: 0;
+   top: 0;
+   padding: 0;
+}
+#Tabs1 .description
+{
+   font-weight: normal;
+   font-style: normal;
+   font-size: 13px;
+}
+#RollOver8
+{
+   border: 0px solid transparent;
+   margin: 0;
+}
+#RollOver8 a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#RollOver8 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#RollOver8 span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#RollOver8 .hover
+{
+   visibility: hidden;
+}
+#RollOver8:hover .hover
+{
+   visibility: visible;
+}
+#RollOver8:hover span
+{
+   visibility: hidden;
+}
+#RollOver8 img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#RollOver12
+{
+   border: 0px solid transparent;
+   margin: 0;
+}
+#RollOver12 a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#RollOver12 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#RollOver12 span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#RollOver12 .hover
+{
+   visibility: hidden;
+}
+#RollOver12:hover .hover
+{
+   visibility: visible;
+}
+#RollOver12:hover span
+{
+   visibility: hidden;
+}
+#RollOver12 img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#RollOver9
+{
+   border: 0px solid transparent;
+   margin: 0;
+}
+#RollOver9 a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#RollOver9 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#RollOver9 span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#RollOver9 .hover
+{
+   visibility: hidden;
+}
+#RollOver9:hover .hover
+{
+   visibility: visible;
+}
+#RollOver9:hover span
+{
+   visibility: hidden;
+}
+#RollOver9 img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#RollOver7
+{
+   border: 0px solid transparent;
+   margin: 0;
+}
+#RollOver7 a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#RollOver7 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#RollOver7 span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#RollOver7 .hover
+{
+   visibility: hidden;
+}
+#RollOver7:hover .hover
+{
+   visibility: visible;
+}
+#RollOver7:hover span
+{
+   visibility: hidden;
+}
+#RollOver7 img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Image9
+{
+   direction: ltr;
+   vertical-align: top;
+}
+#Image9
+{
+   border: 0px solid #000000;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Image10
+{
+   direction: ltr;
+   vertical-align: top;
+}
+#Image10
+{
+   border: 0px solid #000000;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Image8
+{
+   direction: ltr;
+   vertical-align: top;
+}
+#Image8
+{
+   border: 0px solid #000000;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Image11
+{
+   direction: ltr;
+   vertical-align: top;
+}
+#Image11
+{
+   border: 0px solid #000000;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Image13
+{
+   direction: ltr;
+   vertical-align: top;
+}
+#Image13
+{
+   border: 0px solid #000000;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#RollOver11
+{
+   border: 0px solid transparent;
+   margin: 0;
+}
+#RollOver11 a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#RollOver11 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#RollOver11 span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#RollOver11 .hover
+{
+   visibility: hidden;
+}
+#RollOver11:hover .hover
+{
+   visibility: visible;
+}
+#RollOver11:hover span
+{
+   visibility: hidden;
+}
+#RollOver11 img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#RollOver10
+{
+   border: 0px solid transparent;
+   margin: 0;
+}
+#RollOver10 a
+{
+   display: block;
+   position: relative;
+   height: 100%;
+   width: 100%;
+}
+#RollOver10 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0;
+}
+#RollOver10 span
+{
+   display: block;
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   z-index: 2;
+}
+#RollOver10 .hover
+{
+   visibility: hidden;
+}
+#RollOver10:hover .hover
+{
+   visibility: visible;
+}
+#RollOver10:hover span
+{
+   visibility: hidden;
+}
+#RollOver10 img
+{
+   border-width: 0;
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#PageFooter2
+{
+   background-color: transparent;
+   background-image: url('images/sprite_bg.jpg');
+   background-repeat: repeat;
+   background-position: left top;
+   box-shadow: 0px 0px 2px #000000;
+   box-sizing: border-box;
+}
