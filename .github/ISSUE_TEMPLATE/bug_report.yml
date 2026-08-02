@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a broken page, asset, or behavior
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is broken?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open ...\n2. Click ...\n3. See ..."
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser/device
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
